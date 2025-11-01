@@ -1,0 +1,15 @@
+Healthcare – Patient Risk Prediction System
+
+This project aims to predict the readmission risk of patients using machine learning.
+The dataset contains patient demographics, lab results, and vitals.
+A Random Forest model was trained to classify whether a patient is likely to be readmitted.
+
+Key Steps:
+1. Data preprocessing (handling missing values, encoding)
+2. Feature scaling and model training
+3. Flask web deployment for real-time prediction
+4. Integration-ready for AWS SageMaker 
+5. Monitoring via CloudWatch or Stackdriver
+
+Outcome:
+Doctors can get an instant “High” or “Low” risk alert for each patient entered in the web app.
